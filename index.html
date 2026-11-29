@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TypeMaster - Typing Speed Challenge</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>TypeMaster</h1>
+        <p class="subtitle">Typing Speed Challenge</p>
+
+        <div class="stats">
+
+            <div class="stat-box">
+                <h3>Time</h3>
+                <p id="timer">60</p>
+            </div>
+
+            <div class="stat-box">
+                <h3>WPM</h3>
+                <p id="wpm">0</p>
+            </div>
+
+            <div class="stat-box">
+                <h3>Accuracy</h3>
+                <p id="accuracy">100%</p>
+            </div>
+
+            <div class="stat-box">
+                <h3>Mistakes</h3>
+                <p id="mistakes">0</p>
+            </div>
+
+        </div>
+
+        <div class="typing-box">
+
+            <h2>Type the following paragraph:</h2>
+
+            <p id="text">
+                Learning web development is an exciting journey.
+                Practice every day to improve your skills and become
+                a successful web developer.
+            </p>
+
+            <textarea
+                id="input"
+                placeholder="Start typing here..."
+                oninput="checkTyping()"
+                disabled>
+            </textarea>
+
+        </div>
+
+        <div class="buttons">
+
+            <button id="startBtn" onclick="startTest()">
+                Start Test
+            </button>
+
+            <button onclick="restartTest()">
+                Restart
+            </button>
+
+        </div>
+
+        <h3 id="result"></h3>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
